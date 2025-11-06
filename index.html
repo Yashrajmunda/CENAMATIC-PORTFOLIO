@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashraj Munda — Cinematic Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+  <link rel="stylesheet" href="style.css" />
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body>
+  <!-- NAVBAR -->              
+  <nav class="nav">
+    
+      <div class="brand">Yashraj Munda</div>
+      <ul class="links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#clients">Client Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="hamburger" class="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    
+    <div id="mobileMenu" class="mobile-menu">
+      <button id="closeMenu" class="close-btn">&times;</button>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#clients">Client Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <h1><span class="highlight">I Create.</span> I Edit. I Design.</h1>
+      <p>Cinematic visuals crafted with emotion and precision.</p>
+      <a href="#projects" class="btn">Explore Work</a>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section dark">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card" data-video="assets/projects/project1.mp4">
+          <video poster="assets/projects/thumbs/project1.jpg" src="assets/projects/project1.mp4" muted preload="metadata"></video>
+          <h3>Atmos Trailer</h3>
+          <p>Experimental film cut exploring tone and shadow.</p>
+        </article>
+
+        <article class="card" data-video="assets/projects/project2.mp4">
+          <video poster="assets/projects/thumbs/project2.jpg" src="assets/projects/project2.mp4" muted preload="metadata"></video>
+          <h3>Concept Reel</h3>
+          <p>High-energy motion piece with sync edits.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT WORK -->
+  <section id="clients" class="section darker">
+    <div class="container">
+      <h2>Client Work & Reviews</h2>
+      <div class="grid">
+        <article class="card" data-video="assets/clients/client1.mp4">
+          <video poster="assets/clients/thumbs/client1.jpg" src="assets/clients/client1.mp4" muted preload="metadata"></video>
+          <blockquote>“Cinematic precision and storytelling depth. Perfect delivery.”</blockquote>
+          <p>— Brand X</p>
+        </article>
+
+        <article class="card">
+          <video poster="assets/clients/thumbs/client2.jpg" src="assets/clients/client2.mp4" muted preload="metadata"></video>
+          <blockquote>“One of the most visually cohesive edits we’ve seen.”</blockquote>
+          <p>— Client Y</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+   <!-- Services Section -->
+  <section id="services" class="services">
+    <h2 class="section-title">Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Video Editing</h3>
+        <p>Transforming raw footage into cinematic visual stories.</p>
+      </div>
+      <div class="service-card">
+        <h3>Design & Branding</h3>
+        <p>Creating visuals that connect emotion and identity.</p>
+      </div>
+      <div class="service-card">
+        <h3>Content Strategy</h3>
+        <p>Crafting impactful visual experiences for digital platforms.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section dark">
+    <div class="container contact">
+      <h2>Get in Touch</h2>
+      <p>Let's collaborate — <h3 style="padding-bottom: 1rem;">reach out for projects or partnerships.</h3> </p>
+      <form onsubmit="event.preventDefault(); alert('Add your backend handler');">
+        <input type="text" placeholder="Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button class="btn">Send</button>
+      </form>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/y_ashh_20" target="_blank"><i class="uil uil-instagram"></i></a>
+        <a href="https://www.youtube.com/@YashRajmunda" target="_blank"><i class="uil uil-youtube"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Yashraj Munda — All rights reserved
+  </footer>
+
+   <!-- Lightbox Video Modal -->
+  <div id="videoModal" class="video-modal">
+    <div class="video-container">
+      <button id="closeVideo" class="close-video">&times;</button>
+      <video id="modalVideo" controls autoplay></video>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
